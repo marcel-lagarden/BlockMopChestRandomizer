@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "de/pixelpetertv/blockmopchestrandomizer/mixin/LootableContainerBlockEntityMixin": {
+      "createMenu": "Lnet/minecraft/class_2621;createMenu(ILnet/minecraft/class_1661;Lnet/minecraft/class_1657;)Lnet/minecraft/class_1703;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "de/pixelpetertv/blockmopchestrandomizer/mixin/LootableContainerBlockEntityMixin": {
+        "createMenu": "Lnet/minecraft/class_2621;createMenu(ILnet/minecraft/class_1661;Lnet/minecraft/class_1657;)Lnet/minecraft/class_1703;"
+      }
+    }
+  }
+}

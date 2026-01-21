@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "blockmopchestrandomizer",
+  "version": "1.0.0",
+  "name": "BlockMopChestRandomizer",
+  "description": "Randomisiert Block-Drops, Mob-Drops und Chest-Loot (inkl. LootTable-Swap-Modus) pro Welt - per OP-Menü steuerbar.",
+  "authors": [
+    "PixelpeterTV"
+  ],
+  "contact": {
+    "sources": "https://modrinth.com"
+  },
+  "license": "MIT",
+  "icon": "assets/blockmopchestrandomizer/icon.png",
+
+  "environment": "*",
+
+  "mixins": [
+    "blockmopchestrandomizer.mixins.json"
+  ],
+
+  "entrypoints": {
+    "main": [
+      "de.pixelpetertv.blockmopchestrandomizer.BlockMopChestRandomizer"
+    ],
+    "client": [
+      "de.pixelpetertv.blockmopchestrandomizer.client.BlockMopChestRandomizerClient"
+    ]
+  },
+
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
